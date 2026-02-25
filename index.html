@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IEQ Electric - ipari és lakossági villanyszerelés Győrben és környékén: tervezés, kivitelezés, karbantartás, EV töltő, napelem.">
+  <link rel="icon" type="image/png" href="src/logo.png">
+  <title>IEQ Electric | Ipari és lakossági villanyszerelés</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo">
+    </a>
+    <nav class="nav-links">
+      <a href="ipari.html" data-i18n="navIndustrial">Ipari</a>
+      <a href="lakossagi.html" data-i18n="navResidential">Lakossági</a>
+    </nav>
+    <div class="switches">
+      <div class="lang-switch">
+        <button type="button" class="lang active" data-lang="hu" aria-label="Magyar">🇭🇺</button>
+        <button type="button" class="lang" data-lang="en" aria-label="English">🇬🇧</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="landing-split" id="home">
+      <div class="split-info">
+        <p class="eyebrow" data-i18n="indexHeroEyebrow">Tervezés • Kivitelezés • Karbantartás</p>
+        <h1 data-i18n="indexHeroTitle">Válaszd ki a területet: ipari vagy lakossági megoldások.</h1>
+        <p class="lede" data-i18n="indexHeroLead">Az IEQ Electric prémium villamos kivitelezést és felügyeletet kínál nagyvállalati és otthoni ügyfeleknek. Lépj be a hozzád illő területre.</p>
+        <div class="split-actions">
+          <a class="button solid" href="ipari.html" data-i18n="indexCTAIndustrial">Ipari belépés</a>
+          <a class="button ghost" href="lakossagi.html" data-i18n="indexCTAResidential">Lakossági belépés</a>
+        </div>
+      </div>
+      <div class="split-grid">
+        <a class="split-card industrial" href="ipari.html" style="--bg-image: url('src/ipari.jpeg');">
+          <div class="split-card-overlay">
+            <span class="pill" data-i18n="panelIndustrialPill">Ipari</span>
+            <h3 data-i18n="panelIndustrialTitle">Stabil teljesítmény üzemekhez</h3>
+            <p data-i18n="panelIndustrialCopy">Energiaelosztás, vezérlőszekrények, villamos hálózatok és karbantartás gyártó és logisztikai környezetben.</p>
+            <span class="panel-link" data-i18n="panelExplore">Részletek</span>
+          </div>
+        </a>
+        <a class="split-card residential" href="lakossagi.html" style="--bg-image: url('src/lakossagi.jpg');">
+          <div class="split-card-overlay">
+            <span class="pill" data-i18n="panelResidentialPill">Lakossági</span>
+            <h3 data-i18n="panelResidentialTitle">Élhető, biztonságos otthon</h3>
+            <p data-i18n="panelResidentialCopy">Okos megoldások, új építés és felújítás, érintésvédelem, gyors hibaelhárítás.</p>
+            <span class="panel-link" data-i18n="panelExplore">Részletek</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo small">
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:info@ieqelectric.eu">info@ieqelectric.eu</a>
+      <a href="tel:+36704328876">+36 70 432 88 76</a>
+    </div>
+    <div class="footer-legal">
+      <a href="impresszum.html">Impresszum</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

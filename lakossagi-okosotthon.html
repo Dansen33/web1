@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Okos otthon tervezés, kivitelezés, programozás – IEQ Electric.">
+  <link rel="icon" type="image/png" href="src/logo.png">
+  <title>IEQ Electric | Okos otthon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="lakossagi.html">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo">
+    </a>
+    <nav class="nav-links">
+      <a href="lakossagi.html#home" data-i18n="navHome">Kezdőlap</a>
+      <a href="lakossagi.html#services" data-i18n="navServices">Szolgáltatások</a>
+      <a href="lakossagi.html#contact" data-i18n="navContact">Kapcsolat</a>
+      <a href="lakossagi.html#blog" data-i18n="navBlog">Blog</a>
+    </nav>
+    <div class="switches">
+      <div class="lang-switch">
+        <button type="button" class="lang active" data-lang="hu" aria-label="Magyar">🇭🇺</button>
+        <button type="button" class="lang" data-lang="en" aria-label="English">🇬🇧</button>
+      </div>
+      <div class="quick-switch">
+        <a href="lakossagi.html" class="pill soft" data-i18n="quickResidentialHome">Lakossági</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-page" style="--hero-image: url('src/smarthome.jpeg');">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="smartHeroEyebrow">Okos otthon</p>
+        <h1 data-i18n="smartHeroTitle">Tervezés, kivitelezés, programozás</h1>
+        <div class="hero-actions">
+          <a class="button solid" href="lakossagi.html?service=res-smart#contact" data-service-prefill="res-smart" data-i18n="detailCTA">Ajánlatkérés</a>
+          <a class="button ghost" href="lakossagi.html#services" data-i18n="detailBack">Vissza a szolgáltatásokhoz</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sector">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="detailWhatEyebrow">Mit tartalmaz</p>
+        <h2 data-i18n="smartWhatTitle">Okos funkciók előkészítve és beüzemelve.</h2>
+        <p class="section-lead" data-i18n="smartWhatLead">Előkészítés, kábelezés, vezérlés, beállítás és dokumentáció.</p>
+      </div>
+      <div class="highlight">
+        <div>
+          <h3 data-i18n="smartWhatCardTitle">Okos otthon csomag</h3>
+          <p data-i18n="smartWhatCardCopy">Előkábelezés, vezérlők, szenzorok, beüzemelés és app-hangolás.</p>
+        </div>
+        <ul class="bullets">
+          <li data-i18n="smartBullet1">Világítás, fűtés, árnyékolás integráció</li>
+          <li data-i18n="smartBullet2">Vezérlők és szenzorok beállítása</li>
+          <li data-i18n="smartBullet3">App-hangolás és dokumentáció</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sector">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="detailWhyEyebrow">Miért fontos</p>
+        <h2 data-i18n="smartWhyTitle">Mit jelent az okos otthon kivitelezés?</h2>
+        <p class="section-lead" data-i18n="smartWhyLead">A megbízható okos rendszer alapja a jó előkészítés és a stabil villamos háttér.</p>
+      </div>
+      <div class="card">
+        <p data-i18n="smartWhyBody">Okos otthon telepítésnél a vezérlők, szenzorok, világítási és fűtési pontok előkészítése, a megfelelő kábelezés és védelem elengedhetetlen. A jó kivitelezés lehetővé teszi a stabil működést, csökkenti a hibák és kompatibilitási gondok esélyét, és megkönnyíti a későbbi bővítést. A dokumentáció és jelölés segít abban, hogy karbantartáskor vagy fejlesztéskor gyorsan átlátható legyen a rendszer.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo small">
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:info@ieqelectric.eu">info@ieqelectric.eu</a>
+      <a href="tel:+36704329040">+36 70 432 90 40</a>
+    </div>
+    <div class="footer-legal">
+      <a href="impresszum.html">Impresszum</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

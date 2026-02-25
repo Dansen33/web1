@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lakóépületek villamossági felújítása, régi vezetékek cseréje – IEQ Electric.">
+  <link rel="icon" type="image/png" href="src/logo.png">
+  <title>IEQ Electric | Felújítás</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="lakossagi.html">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo">
+    </a>
+    <nav class="nav-links">
+      <a href="lakossagi.html#home" data-i18n="navHome">Kezdőlap</a>
+      <a href="lakossagi.html#services" data-i18n="navServices">Szolgáltatások</a>
+      <a href="lakossagi.html#contact" data-i18n="navContact">Kapcsolat</a>
+      <a href="lakossagi.html#blog" data-i18n="navBlog">Blog</a>
+    </nav>
+    <div class="switches">
+      <div class="lang-switch">
+        <button type="button" class="lang active" data-lang="hu" aria-label="Magyar">🇭🇺</button>
+        <button type="button" class="lang" data-lang="en" aria-label="English">🇬🇧</button>
+      </div>
+      <div class="quick-switch">
+        <a href="lakossagi.html" class="pill soft" data-i18n="quickResidentialHome">Lakossági</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-page" style="--hero-image: url('src/felujitas.jpeg');">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="retrofitHeroEyebrow">Felújítás</p>
+        <h1 data-i18n="retrofitHeroTitle">Régi vezetékek cseréje</h1>
+        <div class="hero-actions">
+          <a class="button solid" href="lakossagi.html?service=res-retrofit#contact" data-service-prefill="res-retrofit" data-i18n="detailCTA">Ajánlatkérés</a>
+          <a class="button ghost" href="lakossagi.html#services" data-i18n="detailBack">Vissza a szolgáltatásokhoz</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sector">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="detailWhatEyebrow">Mit tartalmaz</p>
+        <h2 data-i18n="retrofitWhatTitle">Biztonságos és korszerű hálózat.</h2>
+        <p class="section-lead" data-i18n="retrofitWhatLead">Vezetékhálózat csere, védelem, mérés és dokumentáció.</p>
+      </div>
+      <div class="highlight">
+        <div>
+          <h3 data-i18n="retrofitWhatCardTitle">Felújítási csomag</h3>
+          <p data-i18n="retrofitWhatCardCopy">Kábelek cseréje, elosztók korszerűsítése, védelem és mérés frissítése.</p>
+        </div>
+        <ul class="bullets">
+          <li data-i18n="retrofitBullet1">Régi kábelek bontása és csere</li>
+          <li data-i18n="retrofitBullet2">Elosztók, védelem, jelölés</li>
+          <li data-i18n="retrofitBullet3">Mérés és jegyzőkönyv</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sector">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="detailWhyEyebrow">Miért fontos</p>
+        <h2 data-i18n="retrofitWhyTitle">Mit jelent a villamos felújítás?</h2>
+        <p class="section-lead" data-i18n="retrofitWhyLead">A régi hálózat cseréje nem csak kényelmi, hanem biztonsági kérdés is.</p>
+      </div>
+      <div class="card">
+        <p data-i18n="retrofitWhyBody">Felújításkor a régi kábelek, elavult elosztók és hiányos védelem komoly kockázatot jelenthetnek. A modernizálás során cseréljük a kábeleket, korszerűsítjük az elosztókat, beállítjuk a védelmeket és mindent jelölünk, mérünk, dokumentálunk. Ez csökkenti a meghibásodások és tűzesetek esélyét, növeli a lakás értékét, és felkészíti a hálózatot új fogyasztókra vagy okos megoldásokra is.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo small">
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:info@ieqelectric.eu">info@ieqelectric.eu</a>
+      <a href="tel:+36704329040">+36 70 432 90 40</a>
+    </div>
+    <div class="footer-legal">
+      <a href="impresszum.html">Impresszum</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

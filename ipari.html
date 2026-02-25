@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ipari villanyszerelés Győrben és országosan: gépbetáplálás, elosztók, ipari napelem, karbantartás – IEQ Electric.">
+  <link rel="icon" type="image/png" href="src/logo.png">
+  <title>IEQ Electric | Ipari villamos kivitelezés</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo">
+    </a>
+    <nav class="nav-links">
+      <a href="#home" data-i18n="navHome">Kezdőlap</a>
+      <a href="#services" data-i18n="navServices">Szolgáltatások</a>
+      <a href="#blog" data-i18n="navBlog">Blog</a>
+      <a href="#contact" data-i18n="navContact">Kapcsolat</a>
+    </nav>
+    <div class="switches">
+      <div class="quick-switch">
+        <a href="ipari.html" class="pill soft" data-i18n="quickIndustrialHome">Ipari</a>
+        <a href="lakossagi.html" class="pill soft" data-i18n="quickResidentialHome">Lakossági</a>
+      </div>
+      <div class="lang-switch">
+        <button type="button" class="lang active" data-lang="hu" aria-label="Magyar">🇭🇺</button>
+        <button type="button" class="lang" data-lang="en" aria-label="English">🇬🇧</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-page" id="home" style="--hero-image: url('src/ipari.jpeg');">
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="industrialHeroEyebrow">Ipari villamos kivitelezés</p>
+        <h1 data-i18n="industrialHeroTitle">Üzembiztos energia nagy terhelésre.</h1>
+        <p class="lede" data-i18n="industrialHeroLead">Nagyvállalati infrastruktúrák, gyártósorok és logisztikai központok villamos rendszereinek tervezése, kivitelezése és karbantartása egy kézben.</p>
+        <div class="hero-actions">
+          <a class="button solid" href="#contact" data-i18n="industrialHeroCTA">Ajánlatkérés</a>
+          <a class="button ghost" href="lakossagi.html" data-i18n="industrialHeroAltCTA">Lakossági oldal</a>
+        </div>
+        <div class="hero-meta">
+          <span data-i18n="heroMeta1">Saját kivitelező csapat</span>
+          <span data-i18n="heroMeta2">Rendszeres karbantartás</span>
+          <span data-i18n="heroMeta3">Gyors helyszíni kiszállás</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sector" id="services">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="industrialEyebrow">Ipari megoldások</p>
+        <h2 data-i18n="industrialTitle">Nagy terhelésre méretezett, üzembiztos rendszerek.</h2>
+        <p class="section-lead" data-i18n="industrialLead">Tervezés, kivitelezés és felügyelet egy kézben, hogy a termelés biztonságosan, megszakítás nélkül fusson.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card service-card" data-service-link="ipari-geptelepites.html" style="--card-image: url('src/geptelepites.jpeg'); --card-pos: center 40%;">
+          <div class="card-header">
+            <div class="dot"></div>
+            <p class="eyebrow" data-i18n="industrialCardMachineEyebrow">Géptelepítés</p>
+          </div>
+          <h3><a class="service-title-link" href="ipari-geptelepites.html" data-i18n="industrialCardMachineTitle">Gépbetáplálás és beüzemelés</a></h3>
+          <p data-i18n="industrialCardMachineCopy">Gépek betáplálása, kábelezése, védelme és jelölése, hogy az indulás zökkenőmentes legyen.</p>
+          <div class="card-actions">
+            <button class="button service small" type="button" data-service-prefill="machine" data-i18n="ctaRequest">Ajánlatkérés</button>
+          </div>
+        </article>
+        <article class="card service-card" data-service-link="ipari-kivitelezes.html" style="--card-image: url('src/kivitelezes.jpeg'); --card-pos: center 35%;">
+          <div class="card-header">
+            <div class="dot"></div>
+            <p class="eyebrow" data-i18n="industrialCardBuildEyebrow">Kivitelezés</p>
+          </div>
+          <h3><a class="service-title-link" href="ipari-kivitelezes.html" data-i18n="industrialCardBuildTitle">Ipari villamos hálózatok</a></h3>
+          <p data-i18n="industrialCardBuildCopy">Elosztók, világítás, kábelpályák, betáplálások és védelem komplett kivitelezése.</p>
+          <div class="card-actions">
+            <button class="button service small" type="button" data-service-prefill="build" data-i18n="ctaRequest">Ajánlatkérés</button>
+          </div>
+        </article>
+        <article class="card service-card" data-service-link="ipari-napelem.html" style="--card-image: url('src/industrial-solar.jpeg'); --card-pos: center 38%;">
+          <div class="card-header">
+            <div class="dot"></div>
+            <p class="eyebrow" data-i18n="industrialCardSolarEyebrow">Napelem</p>
+          </div>
+          <h3><a class="service-title-link" href="ipari-napelem.html" data-i18n="industrialCardSolarTitle">Ipari napelemes rendszerek</a></h3>
+          <p data-i18n="industrialCardSolarCopy">Tervezés, engedélyezés, telepítés és monitoring, ipari fogyasztókra méretezve.</p>
+          <div class="card-actions">
+            <button class="button service small" type="button" data-service-prefill="solar" data-i18n="ctaRequest">Ajánlatkérés</button>
+          </div>
+        </article>
+      </div>
+      <div class="highlight">
+        <div>
+          <p class="eyebrow" data-i18n="industrialHighlightEyebrow">Megbízhatóság</p>
+          <h3 data-i18n="industrialHighlightTitle">Gyártósorok, raktárak, irodák – egy kézből kivitelezve.</h3>
+          <p data-i18n="industrialHighlightCopy">Projektmenedzsment, anyagbeszerzés, kivitelezés, dokumentáció. A csapatunk végig jelen van a tervezéstől az átadásig.</p>
+        </div>
+        <ul class="bullets">
+          <li data-i18n="industrialBullet1">Áramellátás és világítás ipari környezetben</li>
+          <li data-i18n="industrialBullet2">Érintés- és tűzvédelmi előírásoknak megfelelő kivitelezés</li>
+          <li data-i18n="industrialBullet3">Készenléti támogatás üzemzavar esetén</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sector" id="process">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="processEyebrow">Folyamat</p>
+        <h2 data-i18n="industrialProcessTitle">Lépésről lépésre tervezünk az üzembiztonságra.</h2>
+        <p class="section-lead" data-i18n="industrialProcessLead">Átlátható projektmenedzsment, dokumentált mérföldkövek, éles indulásra kész rendszerek.</p>
+      </div>
+      <div class="process-grid">
+        <article class="card glass">
+          <div class="card-header">
+            <div class="dot soft"></div>
+            <p class="eyebrow" data-i18n="industrialProcess1Eyebrow">Felmérés</p>
+          </div>
+          <h3 data-i18n="industrialProcess1Title">Helyszíni bejárás és terhelés-terv</h3>
+          <p data-i18n="industrialProcess1Copy">Meglévő infrastruktúra, terhelési igények, biztonsági és szabványkövetelmények feltérképezése.</p>
+        </article>
+        <article class="card glass">
+          <div class="card-header">
+            <div class="dot soft"></div>
+            <p class="eyebrow" data-i18n="industrialProcess2Eyebrow">Kivitelezés</p>
+          </div>
+          <h3 data-i18n="industrialProcess2Title">Szabványos kábelezés, jelölés, mérések</h3>
+          <p data-i18n="industrialProcess2Copy">Anyagbeszerzés, kábelezés, szekrényépítés, mérések és dokumentáció készre jelentéssel.</p>
+        </article>
+        <article class="card glass">
+          <div class="card-header">
+            <div class="dot soft"></div>
+            <p class="eyebrow" data-i18n="industrialProcess3Eyebrow">Üzemeltetés</p>
+          </div>
+          <h3 data-i18n="industrialProcess3Title">Karbantartás és gyors beavatkozás</h3>
+          <p data-i18n="industrialProcess3Copy">Rendszeres felügyelet, hőkamerás vizsgálat, hibaelhárítás és bővítési támogatás.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sector" id="blog">
+      <div class="section-header">
+        <p class="eyebrow" data-i18n="industrialBlogEyebrow">Blog</p>
+        <h2 data-i18n="industrialBlogTitle">Energiabiztos üzemek: tippek és esettanulmányok.</h2>
+        <p class="section-lead" data-i18n="industrialBlogLead">Röviden a legfontosabbakról: géptelepítés, ipari napelem, karbantartás.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-header">
+            <div class="dot"></div>
+            <p class="eyebrow" data-i18n="industrialBlogPost1Eyebrow">Esettanulmány</p>
+          </div>
+          <h3 data-i18n="industrialBlogPost1Title">Géptelepítés minimális állásidővel</h3>
+          <p data-i18n="industrialBlogPost1Copy">Terhelés-tervezés, jelölés és mérések, hogy az új gépsor gyorsan induljon.</p>
+        </article>
+        <article class="card">
+          <div class="card-header">
+            <div class="dot"></div>
+            <p class="eyebrow" data-i18n="industrialBlogPost3Eyebrow">Tipp</p>
+          </div>
+          <h3 data-i18n="industrialBlogPost3Title">Ipari napelem integrálása</h3>
+          <p data-i18n="industrialBlogPost3Copy">Betáplálás, védelem és monitoring, hogy a termelés biztonságban maradjon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow" data-i18n="contactEyebrow">Ajánlatkérés</p>
+        <h2 data-i18n="contactTitle">Írj nekünk, és visszahívunk.</h2>
+        <p class="section-lead" data-i18n="contactLead">Röviden írd le a projektet vagy a hibát, és felvesszük veled a kapcsolatot a részletek egyeztetéséhez.</p>
+        <form class="contact-form">
+          <label>
+            <span data-i18n="formService">Szolgáltatás</span>
+            <select name="service" data-service-select>
+              <option value="general" data-i18n="formServiceGeneral">Kapcsolatfelvétel</option>
+              <option value="machine" data-i18n="formServiceMachine">Géptelepítés</option>
+              <option value="build" data-i18n="formServiceBuild">Ipari kivitelezés</option>
+              <option value="solar" data-i18n="formServiceSolar">Ipari napelem</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="formName">Név</span>
+            <input type="text" name="name" data-i18n-placeholder="formNamePlaceholder" placeholder="Név">
+          </label>
+          <label>
+            <span data-i18n="formCompany">Cégnév</span>
+            <input type="text" name="company" data-i18n-placeholder="formCompanyPlaceholder" placeholder="Cégnév (opcionális)">
+          </label>
+          <label>
+            <span data-i18n="formEmail">E-mail</span>
+            <input type="email" name="email" data-i18n-placeholder="formEmailPlaceholder" placeholder="email@ceg.hu">
+          </label>
+          <label>
+            <span data-i18n="formPhone">Telefon</span>
+            <input type="tel" name="phone" data-i18n-placeholder="formPhonePlaceholder" placeholder="+36...">
+          </label>
+          <label>
+            <span data-i18n="formMessage">Üzenet</span>
+            <textarea name="message" rows="4" data-i18n-placeholder="formMessagePlaceholder" placeholder="Írd le röviden a feladatot"></textarea>
+          </label>
+          <button type="submit" class="button solid full" data-i18n="formButton">Küldés</button>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+      <div class="contact-info">
+        <div class="info-block">
+          <p class="eyebrow" data-i18n="infoBlockTitle">Elérhetőség</p>
+          <h3 class="contact-callout">IEQ Electric</h3>
+          <p class="contact-line">info@ieqelectric.eu</p>
+          <p class="contact-line" data-i18n="infoNote">Írj e-mailt vagy töltsd ki az űrlapot, és keresni fogunk.</p>
+        </div>
+        <div class="info-tags">
+          <span class="pill soft" data-i18n="infoTag1">Tervezés & kivitelezés</span>
+          <span class="pill soft" data-i18n="infoTag2">Felülvizsgálat</span>
+          <span class="pill soft" data-i18n="infoTag3">Karbantartás</span>
+        </div>
+        <div class="info-block">
+          <p class="eyebrow" data-i18n="infoAddressTitle">Iroda</p>
+          <p class="contact-line">IEQ-Electric Kft.</p>
+          <p class="contact-line">H-9022 Győr, Árpád u. 79.</p>
+          <p class="contact-line"><a href="tel:+36704328876">+36 70 432 88 76</a></p>
+          <p class="contact-line"><a href="mailto:info@ieqelectric.eu">info@ieqelectric.eu</a></p>
+        </div>
+        <div class="info-block">
+          <p class="eyebrow">Sales</p>
+          <p class="contact-line"><a href="mailto:sales@ieqelectric.eu">sales@ieqelectric.eu</a></p>
+          <p class="contact-line"><a href="tel:+36202288608">+36 20 228 8608</a></p>
+        </div>
+        <div class="map-card">
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=17.637%2C47.686%2C17.646%2C47.689&layer=mapnik&marker=47.687362%2C17.641606" loading="lazy" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="src/logo.png" alt="IEQ Electric logó" class="logo small">
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:info@ieqelectric.eu">info@ieqelectric.eu</a>
+      <a href="tel:+36704328876">+36 70 432 88 76</a>
+    </div>
+    <div class="footer-legal">
+      <a href="impresszum.html">Impresszum</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
